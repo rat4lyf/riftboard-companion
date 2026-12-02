@@ -1,0 +1,542 @@
+{
+ "snapshot": {
+  "status": "live",
+  "gameTime": 1125,
+  "mode": "CLASSIC",
+  "map": "Summoner’s Rift",
+  "capturedAt": 1794016397156,
+  "activePlayer": "Rift Tester#NA1",
+  "players": [
+   {
+    "id": "Rift Tester#NA1",
+    "name": "Rift Tester#NA1",
+    "champion": "Gwen",
+    "team": "BLUE",
+    "position": "TOP",
+    "level": 9,
+    "kills": 3,
+    "deaths": 1,
+    "assists": 2,
+    "cs": 92,
+    "spells": [
+     "Flash",
+     "Teleport"
+    ],
+    "keystone": "Conqueror",
+    "keystoneId": 8010,
+    "active": true,
+    "dead": false,
+    "items": [
+     {
+      "id": 1054,
+      "slot": 0,
+      "name": "",
+      "count": 1
+     },
+     {
+      "id": 3067,
+      "slot": 1,
+      "name": "",
+      "count": 1
+     },
+     {
+      "id": 3047,
+      "slot": 2,
+      "name": "",
+      "count": 1
+     },
+     {
+      "id": 1082,
+      "slot": 3,
+      "name": "",
+      "count": 1
+     }
+    ]
+   },
+   {
+    "id": "Canopy Ghost#DEMO",
+    "name": "Canopy Ghost#DEMO",
+    "champion": "Lillia",
+    "team": "BLUE",
+    "position": "JUNGLE",
+    "level": 8,
+    "kills": 1,
+    "deaths": 1,
+    "assists": 4,
+    "cs": 71,
+    "spells": [
+     "Unleashed Smite",
+     "Flash"
+    ],
+    "keystone": "Conqueror",
+    "keystoneId": 8010,
+    "active": false,
+    "dead": false,
+    "items": [
+     {
+      "id": 1106,
+      "slot": 0,
+      "name": "Gustwalker Hatchling",
+      "count": 1
+     },
+     {
+      "id": 3115,
+      "slot": 1,
+      "name": "",
+      "count": 1
+     },
+     {
+      "id": 1026,
+      "slot": 2,
+      "name": "",
+      "count": 1
+     },
+     {
+      "id": 1001,
+      "slot": 3,
+      "name": "",
+      "count": 1
+     }
+    ]
+   },
+   {
+    "id": "Paper Lantern#777",
+    "name": "Paper Lantern#777",
+    "champion": "Ahri",
+    "team": "BLUE",
+    "position": "MIDDLE",
+    "level": 9,
+    "kills": 2,
+    "deaths": 0,
+    "assists": 3,
+    "cs": 88,
+    "spells": [
+     "Flash",
+     "Teleport"
+    ],
+    "keystone": "Electrocute",
+    "keystoneId": 8112,
+    "active": false,
+    "dead": false,
+    "items": [
+     {
+      "id": 6657,
+      "slot": 0,
+      "name": "",
+      "count": 1
+     },
+     {
+      "id": 1058,
+      "slot": 1,
+      "name": "",
+      "count": 1
+     },
+     {
+      "id": 3020,
+      "slot": 2,
+      "name": "",
+      "count": 1
+     },
+     {
+      "id": 1052,
+      "slot": 3,
+      "name": "",
+      "count": 1
+     }
+    ]
+   },
+   {
+    "id": "Two Cannons#BOT",
+    "name": "Two Cannons#BOT",
+    "champion": "Jinx",
+    "team": "BLUE",
+    "position": "BOTTOM",
+    "level": 8,
+    "kills": 1,
+    "deaths": 2,
+    "assists": 2,
+    "cs": 83,
+    "spells": [
+     "Flash",
+     "Heal"
+    ],
+    "keystone": "Lethal Tempo",
+    "keystoneId": 8008,
+    "active": false,
+    "dead": false,
+    "items": [
+     {
+      "id": 3031,
+      "slot": 0,
+      "name": "",
+      "count": 1
+     },
+     {
+      "id": 3006,
+      "slot": 1,
+      "name": "",
+      "count": 1
+     },
+     {
+      "id": 1042,
+      "slot": 2,
+      "name": "",
+      "count": 1
+     },
+     {
+      "id": 1036,
+      "slot": 3,
+      "name": "",
+      "count": 1
+     }
+    ]
+   },
+   {
+    "id": "Bubble Tea#SUP",
+    "name": "Bubble Tea#SUP",
+    "champion": "Lulu",
+    "team": "BLUE",
+    "position": "UTILITY",
+    "level": 7,
+    "kills": 0,
+    "deaths": 1,
+    "assists": 6,
+    "cs": 9,
+    "spells": [
+     "Flash",
+     "Exhaust"
+    ],
+    "keystone": "Summon Aery",
+    "keystoneId": 8214,
+    "active": false,
+    "dead": false,
+    "items": [
+     {
+      "id": 3870,
+      "slot": 0,
+      "name": "",
+      "count": 1
+     },
+     {
+      "id": 2065,
+      "slot": 1,
+      "name": "",
+      "count": 1
+     },
+     {
+      "id": 1001,
+      "slot": 2,
+      "name": "",
+      "count": 1
+     },
+     {
+      "id": 2055,
+      "slot": 3,
+      "name": "",
+      "count": 1
+     }
+    ]
+   },
+   {
+    "id": "Iron Choir#EUW",
+    "name": "Iron Choir#EUW",
+    "champion": "Aatrox",
+    "team": "RED",
+    "position": "TOP",
+    "level": 9,
+    "kills": 2,
+    "deaths": 2,
+    "assists": 1,
+    "cs": 85,
+    "spells": [
+     "Flash",
+     "Teleport"
+    ],
+    "keystone": "Conqueror",
+    "keystoneId": 8010,
+    "active": false,
+    "dead": false,
+    "items": [
+     {
+      "id": 6692,
+      "slot": 0,
+      "name": "",
+      "count": 1
+     },
+     {
+      "id": 3111,
+      "slot": 1,
+      "name": "",
+      "count": 1
+     },
+     {
+      "id": 1036,
+      "slot": 2,
+      "name": "",
+      "count": 1
+     },
+     {
+      "id": 1054,
+      "slot": 3,
+      "name": "",
+      "count": 1
+     }
+    ]
+   },
+   {
+    "id": "Night Shift#JGL",
+    "name": "Night Shift#JGL",
+    "champion": "Kayn",
+    "team": "RED",
+    "position": "JUNGLE",
+    "level": 8,
+    "kills": 3,
+    "deaths": 2,
+    "assists": 1,
+    "cs": 63,
+    "spells": [
+     "Primal Smite",
+     "Flash"
+    ],
+    "keystone": "First Strike",
+    "keystoneId": 8369,
+    "active": false,
+    "dead": false,
+    "items": [
+     {
+      "id": 6691,
+      "slot": 1,
+      "name": "",
+      "count": 1
+     },
+     {
+      "id": 1036,
+      "slot": 2,
+      "name": "",
+      "count": 1
+     },
+     {
+      "id": 1001,
+      "slot": 3,
+      "name": "",
+      "count": 1
+     }
+    ],
+    "junglePet": "mosstomper"
+   },
+   {
+    "id": "Stone Echo#MID",
+    "name": "Stone Echo#MID",
+    "champion": "Galio",
+    "team": "RED",
+    "position": "MIDDLE",
+    "level": 9,
+    "kills": 0,
+    "deaths": 1,
+    "assists": 3,
+    "cs": 81,
+    "spells": [
+     "Flash",
+     "Teleport"
+    ],
+    "keystone": "Aftershock",
+    "keystoneId": 8439,
+    "active": false,
+    "dead": true,
+    "items": [
+     {
+      "id": 6657,
+      "slot": 0,
+      "name": "",
+      "count": 1
+     },
+     {
+      "id": 3001,
+      "slot": 1,
+      "name": "",
+      "count": 1
+     },
+     {
+      "id": 1052,
+      "slot": 2,
+      "name": "",
+      "count": 1
+     },
+     {
+      "id": 1001,
+      "slot": 3,
+      "name": "",
+      "count": 1
+     }
+    ],
+    "respawnTimer": 23
+   },
+   {
+    "id": "Moon Archer#ADC",
+    "name": "Moon Archer#ADC",
+    "champion": "Aphelios",
+    "team": "RED",
+    "position": "BOTTOM",
+    "level": 8,
+    "kills": 2,
+    "deaths": 1,
+    "assists": 1,
+    "cs": 84,
+    "spells": [
+     "Flash",
+     "Barrier"
+    ],
+    "keystone": "Press the Attack",
+    "keystoneId": 8005,
+    "active": false,
+    "dead": false,
+    "items": [
+     {
+      "id": 6672,
+      "slot": 0,
+      "name": "",
+      "count": 1
+     },
+     {
+      "id": 3006,
+      "slot": 1,
+      "name": "",
+      "count": 1
+     },
+     {
+      "id": 1036,
+      "slot": 2,
+      "name": "",
+      "count": 1
+     },
+     {
+      "id": 1055,
+      "slot": 3,
+      "name": "",
+      "count": 1
+     }
+    ]
+   },
+   {
+    "id": "Lantern Keeper#RB1",
+    "name": "Lantern Keeper#RB1",
+    "champion": "Thresh",
+    "team": "RED",
+    "position": "UTILITY",
+    "level": 7,
+    "kills": 0,
+    "deaths": 1,
+    "assists": 4,
+    "cs": 10,
+    "spells": [
+     "Flash",
+     "Ignite"
+    ],
+    "keystone": "Glacial Augment",
+    "keystoneId": 8351,
+    "active": false,
+    "dead": false,
+    "items": [
+     {
+      "id": 3870,
+      "slot": 0,
+      "name": "",
+      "count": 1
+     },
+     {
+      "id": 3050,
+      "slot": 1,
+      "name": "",
+      "count": 1
+     },
+     {
+      "id": 1001,
+      "slot": 2,
+      "name": "",
+      "count": 1
+     },
+     {
+      "id": 2055,
+      "slot": 3,
+      "name": "",
+      "count": 1
+     }
+    ]
+   }
+  ],
+  "blue": {
+   "kills": 7,
+   "grubs": 2,
+   "dragons": [
+    "Cloud",
+    "Chemtech"
+   ],
+   "barons": 0,
+   "heralds": 0,
+   "towers": 4
+  },
+  "red": {
+   "kills": 7,
+   "grubs": 1,
+   "dragons": [
+    "Mountain"
+   ],
+   "barons": 0,
+   "heralds": 0,
+   "towers": 5
+  },
+  "dragonHistory": [
+   {
+    "team": "RED",
+    "type": "Mountain"
+   },
+   {
+    "team": "BLUE",
+    "type": "Cloud"
+   },
+   {
+    "team": "BLUE",
+    "type": "Chemtech"
+   }
+  ],
+  "dragonSoul": null,
+  "platform": "NA1",
+  "objectiveEvents": [
+   {
+    "kind": "dragon",
+    "time": 330,
+    "team": "RED",
+    "dragonType": "Mountain"
+   },
+   {
+    "kind": "grub",
+    "time": 512,
+    "team": "BLUE"
+   },
+   {
+    "kind": "grub",
+    "time": 519,
+    "team": "BLUE"
+   },
+   {
+    "kind": "grub",
+    "time": 531,
+    "team": "RED"
+   },
+   {
+    "kind": "dragon",
+    "time": 650,
+    "team": "BLUE",
+    "dragonType": "Cloud"
+   },
+   {
+    "kind": "dragon",
+    "time": 965,
+    "team": "BLUE",
+    "dragonType": "Chemtech"
+   }
+  ]
+ },
+ "updatedAt": 1794016397156,
+ "session": null
+}

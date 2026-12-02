@@ -1,0 +1,30 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="utf-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1" />
+    <title>Your Twitch channel ID · RiftBoard</title>
+    <link rel="stylesheet" href="./channel-id.css" />
+  </head>
+  <body>
+    <main class="panel">
+      <p class="eyebrow">RiftBoard setup</p>
+      <h1>Your broadcaster channel ID</h1>
+      <p>This is your numeric broadcaster channel ID. Use it in <code>CHANNEL_TOKENS</code> and the Windows companion. Your Extension Client ID is different.</p>
+
+      <div id="channel-result" class="result" hidden>
+        <label for="channel-id">Numeric broadcaster channel ID</label>
+        <div class="copy-row">
+          <input id="channel-id" type="text" readonly spellcheck="false" autocomplete="off" />
+          <button id="copy-id" type="button" disabled>Copy ID</button>
+        </div>
+      </div>
+
+      <p id="status" class="status" role="status" aria-live="polite">Waiting for Twitch to provide your channel ID…</p>
+      <p class="hint">Open this page from your Extension’s Configuration screen in Twitch Hosted Test. Opening the HTML file directly will not provide a channel ID.</p>
+      <noscript><p class="status">Enable JavaScript, then reopen the Extension Configuration screen on Twitch.</p></noscript>
+    </main>
+    <script src="https://extension-files.twitch.tv/helper/v1/twitch-ext.min.js"></script>
+    <script src="./channel-id.js"></script>
+  </body>
+</html>
